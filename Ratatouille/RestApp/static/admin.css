@@ -1,0 +1,106 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Georgia, "Times New Roman", serif;
+    background-color: #241a16;
+    color: white;
+}
+
+.page {
+    width: calc(100% - 26px);
+    min-height: calc(100vh - 26px);
+    margin: 13px;
+    padding: 25px 20px 50px;
+
+    background:
+        linear-gradient(rgba(20, 15, 12, 0.35),
+        rgba(20, 15, 12, 0.45)),
+        url("images (3).jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+}
+
+
+
+.navbar {
+    width: 600px;
+    max-width: 100%;
+    margin-left: auto;
+
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+
+    padding: 15px;
+    background-color: #f2f5f7;
+    border: 2px solid black;
+}
+
+.navbar a {
+    color: #392b3c;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+
+.page-title {
+    color: #a8f0ec;
+    font-family: Arial, sans-serif;
+    font-size: 85px;
+    font-weight: bold;
+    margin: 25px 0 45px;
+}
+
+
+
+.team-grid {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    gap: 12px;
+}
+
+.team-card {
+    background-color: #f4f2d7;
+    color: black;
+    text-align: center;
+    border-radius: 12px;
+    padding: 18px 12px;
+}
+
+.team-card img {
+    width: 100%;
+    max-width: 210px;
+    height: 230px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.team-card h2 {
+    font-size: 22px;
+    margin: 14px 0;
+}
+
+.team-card p {
+    font-size: 16px;
+    margin: 10px 0;
+}
+
+
+
+footer {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+
+    background-color: gray;
+    color: black;
+    text-align: center;
+    padding: 5px;
+}
