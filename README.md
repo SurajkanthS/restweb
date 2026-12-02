@@ -1,5 +1,5 @@
 # Ex.05 Complex Problem: Restaurant Website
-## Date: 1-12-2026
+## Date: 2-12-2026
 
 ## AIM:
 To develop a static Restaurant website to display the food items and services provided by them.
@@ -30,8 +30,7 @@ Publish the website in Localhost.
 ## PROGRAM:
 ```
 home.html
-
- <html>
+<html>
 <head>
     
     <title>Maison Francaise - Home</title>
@@ -97,7 +96,7 @@ home.css
 
 body {
     margin: 0;
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: Calibri;   
     
     
 }
@@ -109,14 +108,11 @@ body {
     padding: 25px 20px 50px;
     position: relative;
 
-    background:
-        linear-gradient(rgba(20, 15, 12, 0.4),
-        rgba(20, 15, 12, 0.5)),
-        url("images (3).jpg");
+    background:url("images (3).jpg");
 
     background-size: cover;
     background-position: center;
-    background-attachment: fixed;
+    
 }
 
 
@@ -131,12 +127,12 @@ body {
     align-items: center;
 
     padding: 15px;
-    background-color: #f2f5f7;
+    background-color: whitesmoke;
     border: 2px solid black;
 }
 
 .navbar a {
-    color: #392b3c;
+    color: black;
     font-size: 16px;
     font-weight: bold;
 }
@@ -144,8 +140,8 @@ body {
  
 
 h1 {
-    color: #a8f0ec;
-    font-family: Arial, sans-serif;
+    color: cyan;
+    font-family: Arial;
     font-size: 85px;
     font-weight: bold;
     margin-top: 25px;
@@ -153,26 +149,26 @@ h1 {
 }
 
 h2 {
-    font-family: Arial, sans-serif;
+    font-family: Arial;
     font-size: 35px;
     font-weight: normal;
     margin-top: 0;
-    color: #fff3d7;
+    color: black;
 }
 
 .quote {
     text-align: center;
-    font-size: 23px;
+    font-size: 30px;
     font-style: italic;
-    color: #fff3d7;
+    color: black;
 }
 
 .intro {
     text-align: center;
-    font-family: Arial, sans-serif;
-    font-size: 20px;
+    
+    font-size: 30px;
     margin: 25px 0;
-    color: #fff3d7;
+    color: black;
 }
 
 
@@ -188,7 +184,7 @@ h2 {
 .home-images img {
     width: 48%;
     height: 300px;
-    object-fit: cover;
+    
 }
 
 
@@ -269,14 +265,14 @@ menu.html
                 </div>
 
                 <div class="food-card">
-                    <img src="Crepes.jpg" alt="Crêpes">
-                    <h3>Crêpes</h3>
+                    <img src="Crepes.jpg" alt="Crepes">
+                    <h3>Crepes</h3>
                     <p>Rs. 150/-</p>
                 </div>
 
                 <div class="food-card">
-                    <img src="Creme.jpg" alt="Crème Brûlée">
-                    <h3>Crème Brûlée</h3>
+                    <img src="Creme.jpg" alt="Creme Brulee">
+                    <h3>Creme Brulee</h3>
                     <p>Rs. 200/-</p>
                 </div>
       
@@ -301,8 +297,8 @@ menu.css
 
 body {
     margin: 0;
-    font-family: Georgia, "Times New Roman", serif;
-    background-color: #241a16;
+    font-family: Calibri;
+    background-color: black;
     color: white;
 }
 
@@ -312,14 +308,11 @@ body {
     margin: 13px;
     padding: 25px 20px 50px;
 
-    background:
-        linear-gradient(rgba(20, 15, 12, 0.35),
-        rgba(20, 15, 12, 0.45)),
-        url("images (3).jpg");
+    background:url("images (3).jpg");
 
     background-size: cover;
     background-position: center;
-    background-attachment: fixed;
+    
 }
 
 
@@ -334,12 +327,12 @@ body {
     align-items: center;
 
     padding: 15px;
-    background-color: #f2f5f7;
+    background-color: white;
     border: 2px solid black;
 }
 
 .navbar a {
-    color: #392b3c;
+    color: black;
     font-size: 16px;
     font-weight: bold;
 }
@@ -347,8 +340,8 @@ body {
 
 
 .page-title {
-    color: #a8f0ec;
-    font-family: Arial, sans-serif;
+    color: cyan;
+    font-family: Arial;
     font-size: 85px;
     font-weight: bold;
     margin: 25px 0 45px;
@@ -363,7 +356,7 @@ body {
 }
 
 .food-card {
-    background-color: #f4f2d7;
+    background-color: white;
     color: black;
     text-align: center;
     border-radius: 12px;
@@ -373,7 +366,7 @@ body {
 .food-card img {
     width: 100%;
     height: 190px;
-    object-fit: cover;
+    
     border-radius: 9px;
 }
 
@@ -401,6 +394,7 @@ footer {
     padding: 5px;
 }
 
+
 admin.html
 
 <html>
@@ -426,12 +420,12 @@ admin.html
   <main>
     <h1 class="page-title">ADMINISTRATION</h1>
     <section class="team-grid">
-      <div class="team-card"><img src="Surajkanth.jpeg" alt="S.Surajkanth"><h3>Surajkanth</h3><p>CEO, Co-Founder</p></div>
+      <div class="team-card"><img src="Surajkanth.jpeg" alt="S.Surajkanth"><h3>Surajkanth</h3><p>CEO</p></div>
       <div class="team-card"><img src="Remy.webp" alt="Remy"><h3>Remy</h3><p>Head Chef</p></div>
       <div class="team-card"><img src="hero.webp" alt="Alfredo Linguini"><h3>Alfredo Linguini</h3><p>Operations Manager</p></div>
       <div class="team-card"><img src="tatou.webp" alt="Colette Tatou"><h3>Colette Tatou</h3><p>Customer Service Manager</p></div>
       <div class="team-card"><img src="ego.webp" alt="Anton Ego"><h3>Anton Ego</h3><p>Marketing Manager</p></div>
-      <div class="team-card"><img src="Auguste.webp" alt="Auguste Gusteau"><h3>Auguste Gusteau</h3><p>Co-Founder</p></div>
+      <div class="team-card"><img src="Auguste.webp" alt="Auguste Gusteau"><h3>Auguste Gusteau</h3><p>Founder</p></div>
     </section>
   </main>
 
@@ -445,7 +439,7 @@ admin.html
 </body>
 </html>
 
-admin.css
+menu.css
 
 * {
     box-sizing: border-box;
@@ -453,8 +447,8 @@ admin.css
 
 body {
     margin: 0;
-    font-family: Georgia, "Times New Roman", serif;
-    background-color: #241a16;
+    font-family: Calibri;
+    background-color: black;
     color: white;
 }
 
@@ -464,14 +458,11 @@ body {
     margin: 13px;
     padding: 25px 20px 50px;
 
-    background:
-        linear-gradient(rgba(20, 15, 12, 0.35),
-        rgba(20, 15, 12, 0.45)),
-        url("images (3).jpg");
+    background:url("images (3).jpg");
 
     background-size: cover;
     background-position: center;
-    background-attachment: fixed;
+    
 }
 
 
@@ -486,12 +477,12 @@ body {
     align-items: center;
 
     padding: 15px;
-    background-color: #f2f5f7;
+    background-color: white;
     border: 2px solid black;
 }
 
 .navbar a {
-    color: #392b3c;
+    color: black;
     font-size: 16px;
     font-weight: bold;
 }
@@ -499,8 +490,8 @@ body {
 
 
 .page-title {
-    color: #a8f0ec;
-    font-family: Arial, sans-serif;
+    color: cyan;
+    font-family: Arial;
     font-size: 85px;
     font-weight: bold;
     margin: 25px 0 45px;
@@ -508,34 +499,33 @@ body {
 
 
 
-.team-grid {
+.menu-grid {
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
+    grid-template-columns: repeat(8, 1fr);
     gap: 12px;
 }
 
-.team-card {
-    background-color: #f4f2d7;
+.food-card {
+    background-color: white;
     color: black;
     text-align: center;
     border-radius: 12px;
     padding: 18px 12px;
 }
 
-.team-card img {
+.food-card img {
     width: 100%;
-    max-width: 210px;
-    height: 230px;
-    object-fit: cover;
-    border-radius: 50%;
+    height: 190px;
+    
+    border-radius: 9px;
 }
 
-.team-card h2 {
+.food-card h2 {
     font-size: 22px;
     margin: 14px 0;
 }
 
-.team-card p {
+.food-card p {
     font-size: 16px;
     margin: 10px 0;
 }
@@ -608,9 +598,9 @@ contact.css
 
 body {
     margin: 0;
-    font-family: Georgia, "Times New Roman", serif;
-    background-color: #241a16;
-    color: white;
+    font-family: Calibri;
+    background-color: black;
+    color: cyan;
 }
 
 .page {
@@ -619,14 +609,11 @@ body {
     margin: 13px;
     padding: 25px 20px 50px;
 
-    background:
-        linear-gradient(rgba(20, 15, 12, 0.35),
-        rgba(20, 15, 12, 0.45)),
-        url("images (3).jpg");
+    background:url("images (3).jpg");
 
     background-size: cover;
     background-position: center;
-    background-attachment: fixed;
+    
 }
 
 
@@ -640,12 +627,12 @@ body {
     align-items: center;
 
     padding: 15px;
-    background-color: #f2f5f7;
+    background-color: white;
     border: 2px solid black;
 }
 
 .navbar a {
-    color: #392b3c;
+    color: black;
     font-size: 16px;
     font-weight: bold;
 }
@@ -653,8 +640,8 @@ body {
 
 
 .page-title {
-    color: #a8f0ec;
-    font-family: Arial, sans-serif;
+    color: cyan;
+    
     font-size: 85px;
     font-weight: bold;
     margin: 25px 0 45px;
@@ -674,16 +661,17 @@ body {
 .contact-details h2 {
     font-size: 28px;
     margin: 30px 0 12px;
-    color: #fff3d7;
+    color: black;
 }
 
 .contact-details p {
     font-size: 17px;
     line-height: 1.5;
+    color: cyan;
 }
 
 .contact-details a {
-    color: white;
+    color: black;
 }
 
 
@@ -704,12 +692,14 @@ footer {
 
 
 ## OUTPUT:
-![alt text](image.png)
+![alt text](image-4.png)
 
-![alt text](image-1.png)
+![alt text](image-5.png)
 
-![alt text](image-2.png)
+![alt text](image-6.png)
 
-![alt text](image-3.png)
+![alt text](image-7.png)
+
+
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.

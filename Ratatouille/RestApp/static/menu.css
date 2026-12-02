@@ -4,8 +4,8 @@
 
 body {
     margin: 0;
-    font-family: Georgia, "Times New Roman", serif;
-    background-color: #241a16;
+    font-family: Calibri;
+    background-color: black;
     color: white;
 }
 
@@ -15,10 +15,7 @@ body {
     margin: 13px;
     padding: 25px 20px 50px;
 
-    background:
-        linear-gradient(rgba(20, 15, 12, 0.35),
-        rgba(20, 15, 12, 0.45)),
-        url("images (3).jpg");
+    background:url("images (3).jpg");
 
     background-size: cover;
     background-position: center;
@@ -37,12 +34,12 @@ body {
     align-items: center;
 
     padding: 15px;
-    background-color: #f2f5f7;
+    background-color: white;
     border: 2px solid black;
 }
 
 .navbar a {
-    color: #392b3c;
+    color: black;
     font-size: 16px;
     font-weight: bold;
 }
@@ -50,8 +47,8 @@ body {
 
 
 .page-title {
-    color: #a8f0ec;
-    font-family: Arial, sans-serif;
+    color: cyan;
+    font-family: Arial;
     font-size: 85px;
     font-weight: bold;
     margin: 25px 0 45px;
@@ -76,7 +73,7 @@ body {
 .food-card img {
     width: 100%;
     height: 190px;
-    object-fit: cover;
+    
     border-radius: 9px;
 }
 

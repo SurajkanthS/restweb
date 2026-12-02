@@ -4,7 +4,7 @@
 
 body {
     margin: 0;
-    font-family: Georgia, "Times New Roman", serif;
+    font-family: Calibri;   
     
     
 }
@@ -16,10 +16,7 @@ body {
     padding: 25px 20px 50px;
     position: relative;
 
-    background:
-        linear-gradient(rgba(20, 15, 12, 0.4),
-        rgba(20, 15, 12, 0.5)),
-        url("images (3).jpg");
+    background:url("images (3).jpg");
 
     background-size: cover;
     background-position: center;
@@ -38,12 +35,12 @@ body {
     align-items: center;
 
     padding: 15px;
-    background-color: #f2f5f7;
+    background-color: whitesmoke;
     border: 2px solid black;
 }
 
 .navbar a {
-    color: #392b3c;
+    color: black;
     font-size: 16px;
     font-weight: bold;
 }
@@ -51,8 +48,8 @@ body {
  
 
 h1 {
-    color: #a8f0ec;
-    font-family: Arial, sans-serif;
+    color: cyan;
+    font-family: Arial;
     font-size: 85px;
     font-weight: bold;
     margin-top: 25px;
@@ -60,26 +57,26 @@ h1 {
 }
 
 h2 {
-    font-family: Arial, sans-serif;
+    font-family: Arial;
     font-size: 35px;
     font-weight: normal;
     margin-top: 0;
-    color: #fff3d7;
+    color: black;
 }
 
 .quote {
     text-align: center;
-    font-size: 23px;
+    font-size: 30px;
     font-style: italic;
-    color: #fff3d7;
+    color: black;
 }
 
 .intro {
     text-align: center;
-    font-family: Arial, sans-serif;
-    font-size: 20px;
+    
+    font-size: 30px;
     margin: 25px 0;
-    color: #fff3d7;
+    color: black;
 }
 
 
@@ -95,7 +92,7 @@ h2 {
 .home-images img {
     width: 48%;
     height: 300px;
-    object-fit: cover;
+    
 }
 
 
