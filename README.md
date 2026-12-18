@@ -303,8 +303,8 @@ body {
 }
 
 .page {
-    width: calc(100% - 26px);
-    min-height: calc(100vh - 26px);
+    width: 100%;
+    min-height: 100%;
     margin: 13px;
     padding: 25px 20px 50px;
 
