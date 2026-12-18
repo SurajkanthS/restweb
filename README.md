@@ -439,7 +439,7 @@ admin.html
 </body>
 </html>
 
-menu.css
+admin.css
 
 * {
     box-sizing: border-box;
@@ -462,7 +462,7 @@ body {
 
     background-size: cover;
     background-position: center;
-    
+    background-attachment: fixed;
 }
 
 
@@ -482,7 +482,7 @@ body {
 }
 
 .navbar a {
-    color: black;
+    color: brown;
     font-size: 16px;
     font-weight: bold;
 }
@@ -491,7 +491,7 @@ body {
 
 .page-title {
     color: cyan;
-    font-family: Arial;
+    font-family: Arial, sans-serif;
     font-size: 85px;
     font-weight: bold;
     margin: 25px 0 45px;
@@ -499,33 +499,34 @@ body {
 
 
 
-.menu-grid {
+.team-grid {
     display: grid;
-    grid-template-columns: repeat(8, 1fr);
+    grid-template-columns: repeat(6, 1fr);
     gap: 12px;
 }
 
-.food-card {
-    background-color: white;
+.team-card {
+    background-color: wheat;
     color: black;
     text-align: center;
     border-radius: 12px;
     padding: 18px 12px;
 }
 
-.food-card img {
+.team-card img {
     width: 100%;
-    height: 190px;
+    max-width: 210px;
+    height: 230px;
     
-    border-radius: 9px;
+    border-radius: 50%;
 }
 
-.food-card h2 {
+.team-card h2 {
     font-size: 22px;
     margin: 14px 0;
 }
 
-.food-card p {
+.team-card p {
     font-size: 16px;
     margin: 10px 0;
 }
